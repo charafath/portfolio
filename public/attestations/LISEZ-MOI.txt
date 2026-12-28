@@ -1,0 +1,8 @@
+Copiez ici vos attestations (pdf, jpg ou png) avec exactement ces noms :
+fafi-2026      Fonds Arabo-Africain d'Investissement
+angi-2026      ANGI DSN PRO
+fececam-2026   FECECAM, mars - juin 2026
+fececam-2025   FECECAM, mai - juillet 2025
+fececam-2024   FECECAM, août - septembre 2024
+Exemple : angi-2026.pdf
+Le bouton apparaît seulement si le fichier existe. Relancez npm run dev après l'ajout.
