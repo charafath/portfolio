@@ -20,7 +20,7 @@ export default function Home() {
           <div>
             <p className="eyebrow">{profile.location}</p>
             <h1>OGUI AGBO <em>Charafath</em></h1>
-            <p className="role">{profile.title}<span>{profile.subtitle}</span></p>
+            <p className="role">Développeuse Full Stack <em>&amp;</em> Administratrice réseau</p>
             <p className="lead">Je conçois et développe des solutions numériques modernes, performantes et adaptées aux besoins des utilisateurs et des organisations. Mon parcours associe développement web, systèmes d&apos;information, réseaux informatiques et sécurité numérique.</p>
             <div className="actions"><a className="btn light" href="#projets">Découvrir mes projets →</a><Cv /><a className="btn ghost" href="#contact">Me contacter</a></div>
           </div>

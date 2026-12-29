@@ -223,3 +223,42 @@ input,textarea { font-size:16px; border-radius:10px; background:var(--grey); }
 .portrait span { font:600 6rem "Source Serif 4 Variable",Georgia,serif; color:#fff; }
 @media (max-width:860px) { .portrait { order:-1; width:min(62%,250px); margin-bottom:24px; } }
 .capture { display:block; width:100%; margin-top:20px; border:1px solid var(--line); border-radius:14px; }
+
+/* ── Titre combiné, tailles téléphone, animations ── */
+.role em { font-style:normal; color:var(--accent); }
+
+@media (max-width:860px) {
+  body { font-size:15px; }
+  h2 { font-size:1.5rem; }
+  .section { padding:44px 0; }
+  .split, .contact .split { gap:20px; }
+  .big { font-size:1.02rem; line-height:1.65; }
+  .hero { padding-top:24px; }
+  .hero h1 { font-size:clamp(1.9rem,9vw,2.6rem); }
+  .role { font-size:1.05rem; line-height:1.4; margin:12px 0; }
+  .lead { font-size:.95rem; }
+  .portrait { width:min(48%,190px); margin-bottom:16px; box-shadow:9px 9px 0 -1px var(--accent); }
+  .pillars li { padding:11px 12px; font-size:.85rem; }
+  .pillars strong { font-size:1rem; }
+  .skills { gap:12px; }
+  .skills > div { padding:16px; }
+  .skills h3 { font-size:1.05rem; }
+  .skills ul { gap:6px; }
+  .skills li { font-size:.82rem; padding:4px 10px; line-height:1.4; border-radius:8px; }
+  .project h3, .timeline h3 { font-size:1.1rem; }
+  .project p, .project li, .timeline li { font-size:.9rem; }
+  .btn { min-height:42px; padding:9px 18px; font-size:.92rem; }
+}
+
+@media (prefers-reduced-motion:no-preference) {
+  .portrait, .hero h1, .role, .lead, .hero .actions, .pillars { animation:monte .7s ease-out both; }
+  .hero h1 { animation-delay:.1s; }
+  .role { animation-delay:.2s; }
+  .lead { animation-delay:.3s; }
+  .hero .actions { animation-delay:.4s; }
+  .pillars { animation-delay:.5s; }
+  @supports (animation-timeline:view()) {
+    .skills > div, .project, .timeline > li, .form { animation:monte linear both; animation-timeline:view(); animation-range:entry 0% entry 45%; }
+  }
+}
+@keyframes monte { from { opacity:0; transform:translateY(22px); } }
