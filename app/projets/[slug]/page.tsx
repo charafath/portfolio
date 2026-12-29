@@ -26,6 +26,7 @@ export default async function ProjectPage({ params }: Props) {
         <h1>{p.name}</h1>
         <p className="lead">{p.description}</p>
         <Visual type={p.visual} label={p.name} />
+        {p.slug === "ids" && <img className="capture" src="/captures/ids-remediation.png" alt="Journal des alertes et plan de remédiation du tableau de bord" />}
         <h2>Fonctionnalités</h2>
         <ul className="features">{p.features.map((f) => <li key={f}>{f}</li>)}</ul>
         {p.tech.length > 0 && <><h2>Technologies</h2><p>{p.tech.join(" · ")}</p></>}

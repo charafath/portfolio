@@ -4,7 +4,7 @@ import { useState } from "react";
 import { projects, type Category } from "@/lib/data";
 import Visual from "./Visual";
 
-const filters: [Category | "tous", string][] = [["tous", "Tous"], ["web", "Web"], ["mobile", "Mobile"], ["ia", "IA & Cybersécurité"]];
+const filters: [Category | "tous", string][] = [["tous", "Tous"], ["web", "Web"], ["ia", "IA & Cybersécurité"]];
 
 export default function Projects() {
   const [filter, setFilter] = useState<Category | "tous">("tous");

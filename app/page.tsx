@@ -1,3 +1,4 @@
+import { existsSync } from "node:fs";
 import { experiences, profile, skills } from "@/lib/data";
 import Projects from "@/components/Projects";
 import ContactForm from "@/components/ContactForm";
@@ -5,6 +6,9 @@ import ContactForm from "@/components/ContactForm";
 // Fichiers présents dans public/attestations/
 const attestations = (process.env.NEXT_PUBLIC_ATTESTATIONS ?? "").split(",");
 const attestation = (key: string) => attestations.find((f) => f.slice(0, f.lastIndexOf(".")).toLowerCase() === key);
+
+// Photo : déposez photo.jpg (ou .jpeg, .png, .webp) dans public/
+const photo = ["photo.jpg", "photo.jpeg", "photo.png", "photo.webp"].find((f) => existsSync(`public/${f}`));
 
 const Cv = () => <a className="btn" href={profile.cv} download>Télécharger mon CV</a>;
 
@@ -20,14 +24,8 @@ export default function Home() {
             <p className="lead">Je conçois et développe des solutions numériques modernes, performantes et adaptées aux besoins des utilisateurs et des organisations. Mon parcours associe développement web, systèmes d&apos;information, réseaux informatiques et sécurité numérique.</p>
             <div className="actions"><a className="btn light" href="#projets">Découvrir mes projets →</a><Cv /><a className="btn ghost" href="#contact">Me contacter</a></div>
           </div>
-          <div className="stage" aria-hidden="true">
-            <div className="monogram">CO</div>
-            <div className="editor">
-              <div className="editor-bar"><i /><i /><i /><span>profil.ts</span></div>
-              <pre><code><b>const</b> charafath = {"{"}{"\n"}  role: <s>&quot;Développeuse Full Stack&quot;</s>,{"\n"}  web: [<s>&quot;Next.js&quot;</s>, <s>&quot;Laravel&quot;</s>],{"\n"}  mobile: [<s>&quot;React Native&quot;</s>],{"\n"}  securite: [<s>&quot;Scapy&quot;</s>, <s>&quot;Random Forest&quot;</s>],{"\n"}{"}"};</code></pre>
-            </div>
-            <div className="chip c1">Réseaux &amp; systèmes</div>
-            <div className="chip c2">Cybersécurité &amp; IA</div>
+          <div className="portrait">
+            {photo ? <img src={`/${photo}`} alt={`Photo de ${profile.name}`} width={800} height={1000} /> : <span aria-hidden="true">CO</span>}
           </div>
         </div>
         <ul className="wrap pillars">

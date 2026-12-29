@@ -35,13 +35,9 @@ export const projects: Project[] = [
     features: ["Présentation de l'association", "Présentation des actions et missions", "Actualités", "Formulaires de candidature pour bénévoles", "Formulaires de partenariat", "Contact et newsletter"],
     url: "https://solima-fgv.vercel.app" },
   { slug: "ids", name: "Système intelligent de détection d'intrusion réseau", categories: ["ia"], kind: "Projet académique · Cybersécurité et IA", visual: "ids",
-    description: "Projet de fin de formation consacré à la conception et à la mise en place d'un système intelligent de détection d'intrusion dans un réseau informatique.",
-    tech: ["Python", "Scapy", "Pandas", "Scikit-learn", "Random Forest", "CICIDS2017"],
-    features: ["Capture et analyse du trafic réseau", "Préparation et traitement des données", "Classification du trafic normal et des intrusions", "Détection assistée par intelligence artificielle", "Alertes par email"] },
-  { slug: "azo", name: "AZO – Application mobile de mobilité", categories: ["mobile"], kind: "Expérience professionnelle · ANGI DSN PRO", visual: "mobile",
-    description: "Participation au développement d'une application mobile dédiée à la mobilité et aux déplacements, lors de mon stage professionnel chez ANGI DSN PRO.",
-    tech: ["React Native"],
-    features: ["Conception et intégration d'interfaces mobiles", "Réalisation d'écrans", "Composants et navigation", "Participation au développement de l'application"] },
+    description: "Mémoire de licence réalisé en binôme : un système qui capture le trafic réseau, détecte les scans de ports et les attaques par déni de service, puis alerte l'administrateur.",
+    tech: ["Python", "Scapy", "Pandas", "Scikit-learn", "Random Forest", "Streamlit", "CICIDS2017"],
+    features: ["Capture et analyse du trafic avec Scapy", "Classification par Random Forest", "Tableau de bord en temps réel", "Alertes par email", "Plan de remédiation validé par l'administrateur"] },
 ];
 
 export const skills = [
@@ -56,7 +52,7 @@ export const experiences = [
   { company: "Fonds Arabo-Africain d'Investissement", role: "Stagiaire en Informatique de Gestion", period: "Octobre 2026 – présent", file: "fafi-2026",
     tasks: ["Utilisation du logiciel Microfinat++", "Surveillance de l'état et de la disponibilité des serveurs", "Vérification du fonctionnement des services et applications hébergés"] },
   { company: "ANGI DSN PRO SARL", role: "Stage professionnel – Développement Full Stack", period: "Octobre 2026 – Novembre 2026", file: "angi-2026",
-    tasks: ["Participation au développement de l'application mobile AZO", "Conception et intégration des interfaces et écrans mobiles"] },
+    tasks: ["Participation en équipe au développement d'une application mobile", "Conception et intégration des interfaces et écrans mobiles"] },
   { company: "FECECAM-BENIN", role: "Stage Support & Réseaux Informatiques", period: "Mars 2026 – Juin 2026", file: "fececam-2026",
     tasks: ["Diagnostic des problèmes de connectivité réseau", "Support technique aux employés", "Configuration des postes de travail et imprimantes", "Résolution des pannes courantes"] },
   { company: "FECECAM-BENIN", role: "Stage Support Informatique", period: "Mai 2025 – Juillet 2025", file: "fececam-2025",
